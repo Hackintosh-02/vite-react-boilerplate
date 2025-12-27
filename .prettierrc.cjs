@@ -1,0 +1,9 @@
+module.exports = {
+  semi: false,
+  singleQuote: true,
+  jsxSingleQuote: false,
+  trailingComma: 'es5',
+  printWidth: 80,
+  tabWidth: 2,
+  arrowParens: 'avoid',
+}
